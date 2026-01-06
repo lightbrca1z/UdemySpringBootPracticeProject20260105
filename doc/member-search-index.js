@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"com.example.demo.controller","c":"HelloSpringController","l":"hello()"},{"p":"com.example.demo.controller","c":"HelloSpringController","l":"HelloSpringController()","u":"%3Cinit%3E()"}];updateSearchResults();
